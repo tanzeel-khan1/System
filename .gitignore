@@ -1,6 +1,5 @@
 # dependencies
 node_modules/
-.env
 # environment files
 !.env.example
 
@@ -18,3 +17,4 @@ out/
 # OS files
 .DS_Store
 Thumbs.db
+config.bat
