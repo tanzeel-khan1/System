@@ -3,12 +3,6 @@ import globals from 'globals'
 import reactHooks from 'eslint-plugin-react-hooks'
 import reactRefresh from 'eslint-plugin-react-refresh'
 import { defineConfig, globalIgnores } from 'eslint/config'
-<<<<<<< HEAD
-=======
-import { createRequire } from 'module';
-
-const require = createRequire(import.meta.url);
->>>>>>> 4c0ff0cb25dc6b400aafc2ad78f204cd45e1dff5
 
 export default defineConfig([
   globalIgnores(['dist']),
