@@ -16,9 +16,4 @@ out/
 
 # OS files
 .DS_Store
-<<<<<<< HEAD
 Thumbs.db
-=======
-Thumbs.db
-config.bat
->>>>>>> f4a7a8ab82440a7f06d8ff6a3dc22b7ccdb59d71
